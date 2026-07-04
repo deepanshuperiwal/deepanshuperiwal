@@ -254,8 +254,48 @@ My long-term goal is to become a **Software Development Engineer** focused on bu
 <summary>
 
 ## Network Packet Analyzer
+A Python-based real-time Network Packet Analyzer designed to capture, inspect, and analyze live network traffic. The project leverages Scapy for packet sniffing and decoding, providing deep insights into network communication by extracting protocol-specific information from captured packets. It serves as a lightweight packet inspection tool for understanding network behavior, troubleshooting connectivity issues, and exploring fundamental cybersecurity concepts.
 
-</summary>
+The analyzer supports Deep Packet Inspection (DPI) by parsing packet headers and payloads across multiple protocols, enabling users to monitor network activity in real time. It decodes essential packet attributes such as source and destination IP addresses, port numbers, transport protocols, packet sizes, and payload data, making it useful for network diagnostics and protocol analysis.
+
+Built with a modular architecture, the project is designed for extensibility, allowing additional protocol parsers, packet filters, and analysis modules to be integrated with minimal changes. The application demonstrates practical knowledge of computer networks, socket programming, and packet-level communication, making it a valuable learning resource for students and cybersecurity enthusiasts.
+
+✨ Key Features
+📦 Real-time packet capture and analysis
+🔍 Deep Packet Inspection (DPI)
+🌐 Supports TCP, UDP, ICMP, DNS, HTTP, and HTTPS packet analysis
+📊 Extracts source/destination IPs, ports, protocol information, and packet metadata
+⚡ Efficient packet filtering and protocol parsing
+🧩 Modular architecture for easy feature expansion
+🛡 Useful for network monitoring, debugging, and cybersecurity learning
+🛠 Tech Stack
+Language: Python
+Library: Scapy
+Networking: Socket Programming
+Concepts: Computer Networks, Packet Sniffing, Deep Packet Inspection (DPI), Protocol Analysis
+📚 What I Learned
+
+Through this project, I gained practical experience with:
+
+Packet sniffing using Scapy
+TCP/IP protocol stack and packet structure
+Deep Packet Inspection (DPI)
+Network protocol analysis
+Socket programming
+Real-time packet processing
+Network troubleshooting and traffic analysis
+Writing modular and extensible Python applications
+🚀 Future Enhancements
+Interactive dashboard for live traffic visualization
+PCAP file import and export
+Advanced packet filtering using BPF expressions
+Protocol statistics and traffic analytics
+Intrusion detection rules for suspicious packet patterns
+Export packet summaries to CSV/JSON
+IPv6 protocol support
+DNS and HTTP session reconstruction
+
+
 
 ### Real-time packet inspection and protocol analysis tool built with Python & Scapy.
 
@@ -434,55 +474,6 @@ R.I.D.E Conclave
 
 ---
 
-# Certifications
-
-## AWS
-
-<p>
-
-![](https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws)
-
-![](https://img.shields.io/badge/AWS-Machine%20Learning-232F3E?style=for-the-badge&logo=amazonaws)
-
-</p>
-
----
-
-## Oracle
-
-<p>
-
-![](https://img.shields.io/badge/Oracle-Java-EA1D25?style=for-the-badge&logo=oracle)
-
-![](https://img.shields.io/badge/Oracle-SQL-EA1D25?style=for-the-badge&logo=oracle)
-
-</p>
-
----
-
-## Cisco
-
-<p>
-
-![](https://img.shields.io/badge/Cisco-Networking-1BA0D7?style=for-the-badge&logo=cisco)
-
-![](https://img.shields.io/badge/Cisco-Cyber%20Security-1BA0D7?style=for-the-badge&logo=cisco)
-
-</p>
-
----
-
-## NPTEL
-
-<p>
-
-![](https://img.shields.io/badge/NPTEL-Programming-6D28D9?style=for-the-badge)
-
-![](https://img.shields.io/badge/NPTEL-Artificial%20Intelligence-7C3AED?style=for-the-badge)
-
-</p>
-
----
 <!-- ===================================================================================== -->
 <!--                             CODING PROFILES SECTION                                   -->
 <!-- ===================================================================================== -->
@@ -529,105 +520,6 @@ R.I.D.E Conclave
 
 ---
 
-# GitHub Analytics
-
-<div align="center">
-
-<img height="190em" src="https://github-readme-stats.vercel.app/api?username=deepanshuperiwal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
-
-<img height="190em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepanshuperiwal&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=deepanshuperiwal&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deepanshuperiwal&theme=tokyonight"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deepanshuperiwal&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deepanshuperiwal&theme=tokyonight"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deepanshuperiwal&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=deepanshuperiwal&theme=tokyonight&utcOffset=5.5"/>
-
-</div>
-
----
-
-# GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=deepanshuperiwal&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15"/>
-
-</div>
-
----
-
-# Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deepanshuperiwal&theme=tokyo-night&hide_border=true&radius=12"/>
-
-</div>
-
----
-
-# Contribution Calendar
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/7C3AED/deepanshuperiwal" alt="GitHub Contribution Calendar"/>
-
-</div>
-
----
-
-# Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/deepanshuperiwal/deepanshuperiwal/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
-> **⚠️ Note:** The snake animation will work only after adding the corresponding GitHub Action workflow to your profile repository.
-
----
-
-# Open Source Impact
-
-<div align="center">
-
-<img src="https://github-contributor-stats.vercel.app/api?username=deepanshuperiwal&limit=5&theme=tokyonight&combine_all_yearly_contributions=true"/>
-
-</div>
-
----
 
 # Development Metrics
 
